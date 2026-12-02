@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon TCG</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header id="inicio">
+        <h1>Pokémon TCG</h1>
+        <button id="btn-menu" class="btn-menu" type="button" aria-label="Abrir o cerrar menú" aria-expanded="false" aria-controls="menu-principal">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="menu-principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-el-proyecto">Sobre el proyecto</a></li>
+                <li><a href="#expansiones">Expansiones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-el-proyecto" class="panel sobre-proyecto">
+            <h2>Sobre el proyecto</h2>
+            <p>Proyecto desarrollado para explorar las expansiones y cartas del Pokémon Trading Card Game (TCG). Integra la API de CardDex para obtener información de las distintas colecciones y visualizar las cartas que componen cada expansión.</p>
+            <p><b>Características: </b>Exploración de expansiones, visualización dinámica de cartas, consumo de API REST, navegación mediante paginación, formulario interactivo y diseño responsivo.</p>
+        </section>
+    <section id="expansiones" class="panel">
+        <p id="mensaje-expansiones" class="mensaje-expansiones" role="status"></p>
+        <div id="contenedor-expansiones" class="contenedor-expansiones"></div>
+    </section>
+        <section class="panel panel-cartas">
+            <div id="contenedor-cartas" class="contenedor-cartas"></div>
+            <div id="paginacion" class="paginacion">
+                <button id="anterior">Anterior</button>
+                <button id="siguiente">Siguiente</button>
+            </div>
+        </section>
+
+        <section id="contacto" class="panel panel-contacto">
+            <h2>Contacto</h2>
+            <form id="formulario-contacto" class="formulario-contacto" novalidate>
+                <div class="campo-contacto">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" aria-describedby="error-nombre" required>
+                    <span class="error-contacto" id="error-nombre"></span>
+                </div>
+                <div class="campo-contacto">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" aria-describedby="error-correo" required>
+                    <span class="error-contacto" id="error-correo"></span>
+                </div>
+                <div class="campo-contacto">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" aria-describedby="error-mensaje" required></textarea>
+                    <span class="error-contacto" id="error-mensaje"></span>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <dialog id="modal-enviado" class="modal-enviado">
+        <h2>¡Mensaje enviado!</h2>
+        <form method="dialog">
+            <button type="submit">Cerrar</button>
+        </form>
+    </dialog>
+
+    <footer>
+        <p>Autor: Joana Romay · <a href="mailto:joanaromay@gmail.com">joanaromay@gmail.com</a></p>
+        <p>© 2026 Pokédex - Trabajo Práctico Tecno3F</p>
+        <a class="volver-arriba" href="#inicio" aria-label="Volver arriba" title="Volver arriba">↑</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
